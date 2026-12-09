@@ -1,0 +1,44 @@
+[
+  {
+    "@id": "https://kellermeister-pod.fly.dev/edwin/profile/card",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/PersonalProfileDocument"
+    ],
+    "http://xmlns.com/foaf/0.1/maker": [
+      {
+        "@id": "https://kellermeister-pod.fly.dev/edwin/profile/card#me"
+      }
+    ],
+    "http://xmlns.com/foaf/0.1/primaryTopic": [
+      {
+        "@id": "https://kellermeister-pod.fly.dev/edwin/profile/card#me"
+      }
+    ]
+  },
+  {
+    "@id": "https://kellermeister-pod.fly.dev/edwin/profile/card#me",
+    "@type": [
+      "http://xmlns.com/foaf/0.1/Person"
+    ],
+    "http://www.w3.org/ns/solid/terms#oidcIssuer": [
+      {
+        "@id": "https://kellermeister-pod.fly.dev/"
+      }
+    ],
+    "http://www.w3.org/ns/pim/space#storage": [
+      {
+        "@id": "https://kellermeister-pod.fly.dev/edwin/"
+      }
+    ],
+    "http://www.w3.org/ns/pim/space#preferencesFile": [
+      {
+        "@id": "https://kellermeister-pod.fly.dev/edwin/settings/prefs.ttl"
+      }
+    ],
+    "http://www.w3.org/ns/solid/terms#publicTypeIndex": [
+      {
+        "@id": "https://kellermeister-pod.fly.dev/edwin/settings/publicTypeIndex.ttl"
+      }
+    ]
+  }
+]
